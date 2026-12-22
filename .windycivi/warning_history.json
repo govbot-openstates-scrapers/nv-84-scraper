@@ -190,5 +190,17 @@
     ],
     "failure_type": "P1_SHRINKING_OUTPUT",
     "error_summary": ""
+  },
+  "2026-12-22": {
+    "warning_count": 105,
+    "error_count": 1,
+    "skipped_count": 0,
+    "sample_warnings": [
+      "14:56:10 WARNING nv.bills.BillTabDetail: Encountered error fetching Bill Overview for Home, skipping https://www.leg.state.nv.us/",
+      "14:57:20 WARNING nv.bills.BillTabDetail: Encountered error fetching Bill Overview for Session Information (2011-current), skipping https://www.leg.state.nv.us/App/NELIS/REL/",
+      "14:58:31 WARNING nv.bills.BillTabDetail: Encountered error fetching Bill Overview for Session Information (pre-2011), skipping https://www.leg.state.nv.us/Session/"
+    ],
+    "failure_type": "P1_SHRINKING_OUTPUT",
+    "error_summary": ""
   }
 }
